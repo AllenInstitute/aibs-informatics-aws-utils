@@ -37,7 +37,7 @@ jobs:
         id: setup-uv
         uses: astral-sh/setup-uv@v10.4.2
         with:
-          python-version: ${{ github.event.inputs.python-version }}
+          python-version: ${{ matrix.python-version }}
       - name: Run Release
         run: |
           if [ ${{ matrix.uv-resolution }} == "highest" ]; then
