@@ -16,6 +16,31 @@ pip install aibs-informatics-aws-utils
 uv add aibs-informatics-aws-utils
 ```
 
+### Pre-releases
+
+Ahead of some releases, a pre-release such as `1.2.0a1` (alpha), `1.2.0b1` (beta) or `1.2.0rc1` (release candidate) is published to PyPI for early testing.
+pip and uv never pick a pre-release unless you ask for one, so the commands above always install the newest final release.
+To try a pre-release:
+
+```bash
+# A specific pre-release
+pip install aibs-informatics-aws-utils==1.2.0a1
+
+# The newest version, pre-releases included
+pip install --pre aibs-informatics-aws-utils
+uv add --prerelease allow aibs-informatics-aws-utils
+```
+
+In a uv project, the following in `pyproject.toml` allows pre-releases for every resolve:
+
+```toml
+[tool.uv]
+prerelease = "allow"
+```
+
+Pre-releases have no versioned docs of their own; the `dev` docs follow `main`.
+Pin a final release for anything you depend on.
+
 ## Prerequisites
 
 ### AWS Credentials
