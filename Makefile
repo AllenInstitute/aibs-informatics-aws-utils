@@ -132,7 +132,7 @@ lint-ruff: install ## Run ruff checker
 	uv run ruff check
 
 lint-mypy: install ## Run mypy
-	uv run mypy ./ .github/scripts
+	uv run mypy ./
 
 lint: lint-ruff lint-mypy  ## Run all lint targets (ruff, mypy)
 
